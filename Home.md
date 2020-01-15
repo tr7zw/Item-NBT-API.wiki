@@ -1,7 +1,7 @@
 # Welcome to the NBT API wiki!
 
 NBT API has been tested on Spigot
-(1.7*)1.8.8-1.14.4
+(1.7*)1.8.8-1.15+
 
 The NBTInjector will not work with: 1.12.0, 1.12.1, 1.13.0 (Please just update to the final release of your chosen version)
 On startup you will get a notification if there is a version problem!
@@ -15,9 +15,9 @@ On startup you will get a notification if there is a version problem!
 
 ## What do I have to do as server owner?
 Just download the jar and drop it in the plugins folder. Done.
-Note that outdated plugins may ask for "ItemNBTAPI". In this case download the version 1.8.3 from the versions tab. The outdated "ItemNBTAPI" and "NBTApi" can be used at the same time.
+Note that outdated plugins may ask for "ItemNBTAPI". In this case download the version 1.8.3 from the versions tab. The outdated "ItemNBTAPI" and "NBTAPI" can be used at the same time.
 
-### Don't reload.
+### Don't reload the NBT-Injector
 Reloading in general is a horrible thing and it will break the NBTInjector in horrible ways! When updating plugins/changing configs always restart the server normally!
 
 ## How can I use the API as developer?
