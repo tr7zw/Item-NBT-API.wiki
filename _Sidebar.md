@@ -1,7 +1,7 @@
 [Home](https://github.com/tr7zw/Item-NBT-API/wiki)
 
-[Using the NBT API](https://github.com/tr7zw/Item-NBT-API/wiki/Using-the-NBT-API)
-[Maven](https://github.com/tr7zw/Item-NBT-API/wiki/Using-Maven)
+[Using the NBT API](https://github.com/tr7zw/Item-NBT-API/wiki/Using-the-NBT-API)   
+[Using Maven](https://github.com/tr7zw/Item-NBT-API/wiki/Using-Maven)
 
 ## Code Examples
 ### General
