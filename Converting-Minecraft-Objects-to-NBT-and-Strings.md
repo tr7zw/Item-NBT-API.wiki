@@ -1,6 +1,6 @@
 # Converting Minecraft Objects to NBT and Strings
 The basic idea is that you can convert data into different representations:
-Minecraft Objects <-> NBT <-> String(Json)
+Minecraft Objects <-> NBT <-> String(Mojang-Json)
 
 ### Converting Minecraft Objects into NBT
 ```
