@@ -9,7 +9,7 @@ NBTCompound disp = nbti.addCompound("display");
 disp.setString("Name", "Testitem"); // Setting the name of the Item
 
 NBTList l = disp.getStringList("Lore");
-l.addString("Some lore"); // Adding a bit of lore.
+l.add("Some lore"); // Adding a bit of lore.
 
 NBTCompound skull = nbti.addCompound("SkullOwner"); // Getting the compound, that way we can set the skin information
 skull.setString("Name", "Dragonsbreath Opal"); // Owner's name
