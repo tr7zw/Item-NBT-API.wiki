@@ -5,6 +5,7 @@ Add the following Entries to your pom at the correct location:
   <groupId>de.tr7zw</groupId>
   <artifactId>item-nbt-api-plugin</artifactId>
   <version>VERSION</version>
+  <scope>provided</scope>
 </dependency>
 ```
 (Get the current Version from [here](https://www.spigotmc.org/resources/nbt-api.7939/))
