@@ -35,19 +35,6 @@ Add the following Entries to your pom at the correct location:
   <version>VERSION</version>
 </dependency>
 ```
-### Optional imports
-```
-<dependency>
-  <groupId>de.tr7zw</groupId>
-  <artifactId>nbt-data-api</artifactId>
-  <version>VERSION</version>
-</dependency>
-<dependency>
-  <groupId>de.tr7zw</groupId>
-  <artifactId>nbt-injector</artifactId>
-  <version>VERSION</version>
-</dependency>
-```
 (Get the current Version from [here](https://www.spigotmc.org/resources/nbt-api.7939/))
 ```
 <repositories>
